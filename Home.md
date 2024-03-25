@@ -1,1 +1,1 @@
-Welcome to the privacy-for-safe wiki!
+This Wiki page contains the up-to-date report of the Privacy for Safe project.
